@@ -40,7 +40,12 @@ body.alpha canvas {
     max-height: 100%;
 }
 
-#offline-img.visible {
+body.offline video,
+body.offline canvas {
+    display: none;
+}
+
+body.offline #offline-img[src] {
     display: block;
 }
 
