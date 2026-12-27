@@ -1,18 +1,16 @@
 <!doctype html>
-<html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8" />
+        <title>SABS - WHEP Player</title>
+        <link rel="stylesheet" href="assets/style.css" />
+    </head>
 
-<head>
-    <meta charset="utf-8" />
-    <title>SABS - WHEP Player</title>
-    <link rel="stylesheet" href="assets/style.css" />
-</head>
+    <body>
+        <video id="v" muted></video>
+        <canvas id="c"></canvas>
+        <img id="offline-img" alt="" />
 
-<body>
-    <video id="v" autoplay muted></video>
-    <canvas id="c"></canvas>
-    <img id="offline-img" src="assets/offline.png" alt="Stream offline" />
-
-    <script src="assets/player.js"></script>
-</body>
-
+        <script type="module" src="assets/player.js"></script>
+    </body>
 </html>
